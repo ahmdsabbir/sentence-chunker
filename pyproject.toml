@@ -1,0 +1,16 @@
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+
+[tool.ruff]
+select = ["E", "F", "I"]
+line-length = 88
+indent-width = 4
+
+[tool.ruff.format]
+indent-style = "tab"
+# This ensures Ruff uses 4 spaces for indentation
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
